@@ -1,0 +1,5 @@
+matplotlib
+gmpy2>=2.2
+numpy
+scipy
+sympy

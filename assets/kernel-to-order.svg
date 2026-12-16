@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="144" viewBox="0 0 680 144" role="img" aria-labelledby="title desc">
+  <title id="title">From kernel to convergence order</title>
+  <desc id="desc">A kernel and target operator define a stencil. The stencil's Taylor residual gives the predicted order p.</desc>
+  <rect x="1" y="1" width="678" height="142" rx="18" fill="#101925" stroke="#283747"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 79h139M285 79h110M487 79h138" stroke="#35485b"/>
+    <path d="M56 77c37 0 41-45 69-45s32 45 70 45" stroke="#75dfc0" stroke-width="2.5"/>
+    <path d="M240 61h17m-5-5 5 5-5 5m171-5h17m-5-5 5 5-5 5" stroke="#8095aa" stroke-width="1.5"/>
+    <path d="M298 79V67m21 12V50m21 29V34m21 45V58m21 21V70" stroke="#75dfc0" stroke-width="2"/>
+  </g>
+  <g fill="#75dfc0">
+    <circle cx="298" cy="67" r="3"/><circle cx="319" cy="50" r="3"/><circle cx="340" cy="34" r="3"/><circle cx="361" cy="58" r="3"/><circle cx="382" cy="70" r="3"/>
+    <text x="556" y="66" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-style="italic">O(h<tspan baseline-shift="super" font-size="19">p</tspan>)</text>
+  </g>
+  <g fill="#e2eaf1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500">
+    <text x="125" y="113">Kernel + operator</text>
+    <text x="340" y="113">Stencil weights</text>
+    <text x="556" y="113">Predicted order</text>
+  </g>
+</svg>
